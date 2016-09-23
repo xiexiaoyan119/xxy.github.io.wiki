@@ -9,6 +9,7 @@ TestCase：JUnit3（junit.framework）中，测试用例需要继承TestCase类;
 TestResult
 
 @Test
+@Test(expected = *Exception.class)验证方法将抛出*Exception异常，如果没有抛出的话，则测试失败
 @Ignore
 @BeforeClass　运行一次，用于初始化数据信息，方法名可以任意，但必须是public static void
 @AfterClass，运行一次，方法名可以任意，但必须是public static void
@@ -19,6 +20,9 @@ TestResult
 一套测试用例：@BeforeClass –> @Before –> @Test –> @After –> @AfterClass
 每一个测试方法：@Before –> @Test –> @After
 每个方法都是独立的，不能存在依赖关系
+
+Android中加入JUnit，若通过AS创建的项目，默认dependency中带有
+testCompile 'junit:junit:4.12'
 
 ##mock等框架
 Mock测重于对功能的模拟
