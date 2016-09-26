@@ -28,7 +28,16 @@ testCompile 'junit:junit:4.12'
 Mock测重于对功能的模拟
 JAVA常用的mock框架：
 1. JMock
-2. EasyMock
+2. EasyMock　https://www.tutorialspoint.com/easymock/easymock_environment_setup.htm
+下载：
+3.3.jar https://sourceforge.net/projects/easymock/?source=typ_redirect
+3.2.jar http://mvnrepository.com/artifact/org.easymock/easymock/3.2
+成功调用普通的接口，但调用普通的Class，总提示有问题
+配置：
+解决Ｍock普通的类：
+cgib: https://github.com/cglib/cglib/releases
+objenesis:http://objenesis.org/download.html
+使用：https://www.tutorialspoint.com/easymock/easymock_environment_setup.htm
 3. Mockito
 4. powermock
 
