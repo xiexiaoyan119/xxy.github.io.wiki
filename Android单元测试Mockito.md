@@ -25,10 +25,24 @@ testCompile "org.mockito:mockito-core:1.+"
 ##经典
 创建mock对象
 when(mock.someMethod()).thenReturn(value) 
-
-##＃mockito
+InOrder
 verify
 when
+verifyNoMoreInteractions() 
+快速模拟对象：两步走
+1)类中使用注解，声明mock的对象
+@Mock
+private className classObject;
+2)在测试类的构造方法中initMocks或者在类头部声明RunWith注解，或者使用@Rule都可以
+MockitoAnnotations.initMocks(this);  
+@RunWith(MockitoJUnitRunner.class)  
+@Rule
+public MockitoRule rule = MockitoJUnit.rule();
+
+
+
+
+##＃mockito
 anyBoolean
 anyByte
 anyChar
