@@ -22,6 +22,61 @@ testCompile "org.mockito:mockito-core:1.+"
  when( mock.get(0)).thenReturn(2);
  System.out.println(mock.get(0));#若没有上一步stub，则输出为null，反之，输出为２
  assert 2== mock.get(0);
+##经典
+创建mock对象
+when(mock.someMethod()).thenReturn(value) 
+
+##＃mockito
+verify
+when
+anyBoolean
+anyByte
+anyChar
+anyInt
+anyLong
+anyFloat
+anyDouble
+anyShort
+anyObject
+anyVararg
+any(Class<T> clazz)
+any()
+anyString
+anyList
+anyListOf
+anySet
+anySetOf
+anyMap
+anyCollection
+anyCollectionOf
+eq(各种类型 value)
+same
+isNull
+notNull
+isNotNull
+contains
+matches
+endsWith
+startsWith
+argThat
+charThat
+booleanThat
+byteThat
+shortThat
+...That
+reportMatcher
+
+##＃Stub 打桩
+when().thenReturn()这个过程是输入输出的过程，即Stub打桩
+thenReturn
+thenReturn("").thenReturn("")
+thenThrow
+doThrow
+doAnswer
+doNothing
+doReturn
+
+
 
 ##注意事项
 1.mock对象需要注意数据类型强制转换
@@ -32,3 +87,7 @@ mock的List对象时，注意template，List<Integer> mock = mock( List.class );
 2.mock对象需经过stub之后才会有数据
 mock对象直接调用，默认string类型返回null，int返回0， 布尔返回false
 when( mock.get(0)).thenReturn(2);之后可直接调用，输出期望的结果
+
+3.Stub 对于static和final修饰的方法是无法进行设定
+void方法的模拟只支持doNothing()，没有返回
+同一方法多次stub时，只用最新的一次的返回
