@@ -82,6 +82,7 @@ reportMatcher
 
 ##＃Stub 打桩
 when().thenReturn()这个过程是输入输出的过程，即Stub打桩
+连续打桩when(request.isNetworkConnected()).thenReturn(true, false, true);第一次返回true，第二次返回false,第三次返回true，后续总是返回最后一次打桩的结果
 thenReturn
 thenReturn("").thenReturn("")
 thenThrow
@@ -90,7 +91,9 @@ doAnswer
 doNothing
 doReturn
 
-
+###Answer
+需要自定义方法执行的返回结果,它可以用来处理mock对象没有stubbing的方法的返回值
+doAnswer用来判断执行的方法和方法的参数
 
 ##注意事项
 1.mock对象需要注意数据类型强制转换
