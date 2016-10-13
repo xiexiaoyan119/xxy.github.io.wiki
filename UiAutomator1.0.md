@@ -4,7 +4,7 @@ uiautomatorviewer：位于android-sdk-linux/tools
 
 ##API Level##
 23
-![](https://cloud.githubusercontent.com/assets/11782999/19338675/0d3b57d6-9151-11e6-8ba0-f5d0d777c368.png)
+https://cloud.githubusercontent.com/assets/11782999/19338675/0d3b57d6-9151-11e6-8ba0-f5d0d777c368.png
 
 ##jar包##
 android.jar：位于android-sdk-linux/platforms/android-23
@@ -17,6 +17,6 @@ uiautomator.jar：位于android-sdk-linux/platforms/android-23
 * 执行测试用例
 
 ##详细步骤##
-打开uiautomatorviewer，查看目标应用的ui![](https://cloud.githubusercontent.com/assets/11782999/19338675/0d3b57d6-9151-11e6-8ba0-f5d0d777c368.png)
+打开uiautomatorviewer，查看目标应用的ui
 
 
