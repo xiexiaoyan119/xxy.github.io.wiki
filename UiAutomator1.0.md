@@ -4,7 +4,7 @@ uiautomatorviewer：位于android-sdk-linux/tools
 
 ##API Level##
 23
-https://cloud.githubusercontent.com/assets/11782999/19338675/0d3b57d6-9151-11e6-8ba0-f5d0d777c368.png
+![](https://cloud.githubusercontent.com/assets/11782999/19338868/6a4687ce-9152-11e6-9973-3b9113cd93d4.png)
 
 ##jar包##
 android.jar：位于android-sdk-linux/platforms/android-23
