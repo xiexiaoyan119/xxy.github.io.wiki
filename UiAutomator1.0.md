@@ -62,3 +62,28 @@ public class Calculator extends UiAutomatorTestCase{
 	}
 }
 ![](https://cloud.githubusercontent.com/assets/11782999/19340727/f6135c46-915c-11e6-8cac-28d209443b1a.png)
+*命令行，生成build文件
+android-sdk-linux/tools/android create uitest-project -n 工程名 -t 6 -p 工程目录  
+具体命令：android-sdk-linux/tools/android create uitest-project -n uiautomator -t 6 -p /workspace/uiautomator　　
+-t　6是执行android list得到的API Levle对应的id信息
+![](https://cloud.githubusercontent.com/assets/11782999/19341062/7e375982-915e-11e6-94a1-b2e2ccf41e74.png)
+执行android create命令生成如下内容：　　
+Added file /home/xie/Working/workspace/uiautomator/build.xml　　
+local.properties　　
+project.properties  
+
+*命令行，执行build.xml
+ant build  
+![](https://cloud.githubusercontent.com/assets/11782999/19341202/0c3a3ede-915f-11e6-9822-d38899aaf5d3.png)
+
+*Build的结果，生成项目名.jar
+![](https://cloud.githubusercontent.com/assets/11782999/19341385/ccd6e764-915f-11e6-9ae8-52ae17e5ccb2.png)
+
+*push　Jar到手机/data/local/tmp
+adb shell push 工程名.jar　/data/local/tmp
+
+*执行测试用例脚本
+adb shell　uiautomator runtest 工程名.jar -c 包名.类名　　
+具体命令：adb shell　uiautomator runtest uiautomator.jar -c uiautomator.Calculator
+
+
