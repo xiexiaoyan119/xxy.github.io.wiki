@@ -1,5 +1,6 @@
 ##工具##
-eclipse\nuiautomatorviewer：位于android-sdk-linux/tools
+eclipse
+uiautomatorviewer：位于android-sdk-linux/tools
 
 ##API Level##
 23
