@@ -21,12 +21,11 @@ uiautomator.jar：位于android-sdk-linux/platforms/android-23
 ![](https://cloud.githubusercontent.com/assets/11782999/19340499/c4ae0742-915b-11e6-9eb3-1a6d62d2d8c3.png)
 ![](https://cloud.githubusercontent.com/assets/11782999/19340500/c59a6c2c-915b-11e6-8003-5a3e6bf68444.png)
 
-*打开eclipse,创建Java项目
-*右键选中工程，在Properties > Java Build Path中：Add Library > JUnit 添加JUnit3/4； 
-*右键选中工程，在Properties > Java Build Path中：在Add External JARs，导入android-23/文件夹下的uiautomator.jar，android.jar 
-*编写测试用例脚本
-package uiautomator;
-
+*打开eclipse,创建Java项目　　
+*右键选中工程，在Properties > Java Build Path中：Add Library > JUnit 添加JUnit3/4  
+*右键选中工程，在Properties > Java Build Path中：在Add External JARs，导入android-23/文件夹下的uiautomator.jar，android.jar  
+*编写测试用例脚本  
+package uiautomator;  
 
 import com.android.uiautomator.core.UiDevice;
 import com.android.uiautomator.core.UiObject;
@@ -62,10 +61,10 @@ public class Calculator extends UiAutomatorTestCase{
 	}
 }
 ![](https://cloud.githubusercontent.com/assets/11782999/19340727/f6135c46-915c-11e6-8cac-28d209443b1a.png)
-*命令行，生成build文件
+*命令行，生成build文件  
 android-sdk-linux/tools/android create uitest-project -n 工程名 -t 6 -p 工程目录  
-具体命令：android-sdk-linux/tools/android create uitest-project -n uiautomator -t 6 -p /workspace/uiautomator　　
--t　6是执行android list得到的API Levle对应的id信息
+具体命令：android-sdk-linux/tools/android create uitest-project -n uiautomator -t 6 -p /workspace/uiautomator  
+-t　6是执行android list得到的API Levle对应的id信息  
 ![](https://cloud.githubusercontent.com/assets/11782999/19341062/7e375982-915e-11e6-94a1-b2e2ccf41e74.png)
 执行android create命令生成如下内容：　　
 Added file /home/xie/Working/workspace/uiautomator/build.xml　　
