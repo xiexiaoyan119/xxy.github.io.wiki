@@ -1,0 +1,1 @@
+adb shell am instrument -w -r -e debug false -e class com.example.junittesting.类名 com.example.junittesting.test/android.test.InstrumentationTestRunner
