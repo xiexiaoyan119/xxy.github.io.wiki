@@ -63,12 +63,15 @@ public class Calculator extends UiAutomatorTestCase{
 
 	}
 }
-![](https://cloud.githubusercontent.com/assets/11782999/19340727/f6135c46-915c-11e6-8cac-28d209443b1a.png)
+![](https://cloud.githubusercontent.com/assets/11782999/19340727/f6135c46-915c-11e6-8cac-28d209443b1a.png)  
+
 *命令行，生成build文件  
 android-sdk-linux/tools/android create uitest-project -n 工程名 -t 6 -p 工程目录  
 具体命令：android-sdk-linux/tools/android create uitest-project -n uiautomator -t 6 -p /workspace/uiautomator  
+
 -t　6是执行android list得到的API Levle对应的id信息  
 ![](https://cloud.githubusercontent.com/assets/11782999/19341062/7e375982-915e-11e6-94a1-b2e2ccf41e74.png)
+
 执行android create命令生成如下内容：　　
 Added file /home/xie/Working/workspace/uiautomator/build.xml　　
 local.properties　　
