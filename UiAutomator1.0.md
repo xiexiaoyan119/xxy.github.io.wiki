@@ -76,13 +76,13 @@ project.properties
 ant build  
 ![](https://cloud.githubusercontent.com/assets/11782999/19341202/0c3a3ede-915f-11e6-9822-d38899aaf5d3.png)
 
-*Build的结果，生成项目名.jar
+*Build的结果，生成项目名.jar  
 ![](https://cloud.githubusercontent.com/assets/11782999/19341385/ccd6e764-915f-11e6-9ae8-52ae17e5ccb2.png)
 
-*push　Jar到手机/data/local/tmp
+*push　Jar到手机/data/local/tmp  
 adb shell push 工程名.jar　/data/local/tmp
 
-*执行测试用例脚本
+*执行测试用例脚本  
 adb shell　uiautomator runtest 工程名.jar -c 包名.类名　　
 具体命令：adb shell　uiautomator runtest uiautomator.jar -c uiautomator.Calculator
 
