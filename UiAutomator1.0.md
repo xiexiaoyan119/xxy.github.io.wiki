@@ -89,6 +89,7 @@ adb shell push 工程名.jar　/data/local/tmp
 
 *执行测试用例脚本  
 adb shell　uiautomator runtest 工程名.jar -c 包名.类名　　
-具体命令：adb shell　uiautomator runtest uiautomator.jar -c uiautomator.Calculator
+具体命令：adb shell　uiautomator runtest uiautomator.jar -c uiautomator.Calculator　　
 
-
+*运行结果,可多次反复执行  
+![](https://cloud.githubusercontent.com/assets/11782999/19344445/c06d053c-916c-11e6-9add-a65fe784364f.png)
