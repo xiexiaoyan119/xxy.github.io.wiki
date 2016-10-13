@@ -22,8 +22,11 @@ uiautomator.jar：位于android-sdk-linux/platforms/android-23
 ![](https://cloud.githubusercontent.com/assets/11782999/19340500/c59a6c2c-915b-11e6-8003-5a3e6bf68444.png)
 
 *打开eclipse,创建Java项目　　
+
 *右键选中工程，在Properties > Java Build Path中：Add Library > JUnit 添加JUnit3/4  
+
 *右键选中工程，在Properties > Java Build Path中：在Add External JARs，导入android-23/文件夹下的uiautomator.jar，android.jar  
+
 *编写测试用例脚本  
 package uiautomator;  
 
@@ -71,7 +74,7 @@ Added file /home/xie/Working/workspace/uiautomator/build.xml　　
 local.properties　　
 project.properties  
 
-*命令行，执行build.xml
+*命令行，执行build.xml  
 ant build  
 ![](https://cloud.githubusercontent.com/assets/11782999/19341202/0c3a3ede-915f-11e6-9822-d38899aaf5d3.png)
 
