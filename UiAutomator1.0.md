@@ -18,8 +18,8 @@ uiautomator.jar：位于android-sdk-linux/platforms/android-23
 
 ##详细步骤##
 *打开uiautomatorviewer，查看目标应用的ui
-https://cloud.githubusercontent.com/assets/11782999/19340499/c4ae0742-915b-11e6-9eb3-1a6d62d2d8c3.png
-https://cloud.githubusercontent.com/assets/11782999/19340500/c59a6c2c-915b-11e6-8003-5a3e6bf68444.png
+![](https://cloud.githubusercontent.com/assets/11782999/19340499/c4ae0742-915b-11e6-9eb3-1a6d62d2d8c3.png)
+![](https://cloud.githubusercontent.com/assets/11782999/19340500/c59a6c2c-915b-11e6-8003-5a3e6bf68444.png)
 
 *打开eclipse,创建Java项目
 *右键选中工程，在Properties > Java Build Path中：Add Library > JUnit 添加JUnit3/4； 
@@ -61,4 +61,4 @@ public class Calculator extends UiAutomatorTestCase{
 
 	}
 }
-https://cloud.githubusercontent.com/assets/11782999/19340727/f6135c46-915c-11e6-8cac-28d209443b1a.png
+![](https://cloud.githubusercontent.com/assets/11782999/19340727/f6135c46-915c-11e6-8cac-28d209443b1a.png)
