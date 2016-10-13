@@ -1,5 +1,5 @@
 ##工具##
-eclipse
+eclipse  
 uiautomatorviewer：位于android-sdk-linux/tools
 
 ##API Level##
@@ -7,8 +7,8 @@ uiautomatorviewer：位于android-sdk-linux/tools
 ![](https://cloud.githubusercontent.com/assets/11782999/19338868/6a4687ce-9152-11e6-9973-3b9113cd93d4.png)
 
 ##jar包##
-android.jar：位于android-sdk-linux/platforms/android-23
-uiautomator.jar：位于android-sdk-linux/platforms/android-23
+android.jar：位于android-sdk-linux/platforms/android-23  
+uiautomator.jar：位于android-sdk-linux/platforms/android-23  
 
 ##测试步骤##
 * 确保待测应用在手机的home页面(即主页面)
