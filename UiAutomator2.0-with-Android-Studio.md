@@ -54,18 +54,18 @@ dependencies {　　
 ![](https://cloud.githubusercontent.com/assets/11782999/19374359/81a8dc86-91fd-11e6-80a8-dd1df1243790.png)
 
 *编写测试用例脚本  
-package com.example.junittesting;
-import android.support.test.InstrumentationRegistry;
-import android.support.test.filters.SdkSuppress;
-import android.support.test.runner.AndroidJUnit4;
-import android.support.test.uiautomator.UiDevice;
-import android.support.test.uiautomator.UiObject;
-import android.support.test.uiautomator.UiObjectNotFoundException;
-import android.support.test.uiautomator.UiSelector;
+package com.example.junittesting;  
+import android.support.test.InstrumentationRegistry;  
+import android.support.test.filters.SdkSuppress;  
+import android.support.test.runner.AndroidJUnit4;  
+import android.support.test.uiautomator.UiDevice;  
+import android.support.test.uiautomator.UiObject;  
+import android.support.test.uiautomator.UiObjectNotFoundException;  
+import android.support.test.uiautomator.UiSelector;  
 
-import org.junit.Before;
-import org.junit.Test;
-import org.junit.runner.RunWith;
+import org.junit.Before;  
+import org.junit.Test;  
+import org.junit.runner.RunWith;  
 
 @RunWith(AndroidJUnit4.class)
 @SdkSuppress(minSdkVersion = 18)
