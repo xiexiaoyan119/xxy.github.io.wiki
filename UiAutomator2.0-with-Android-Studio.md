@@ -40,15 +40,15 @@ android {
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }
     }
-}
+}　　
 dependencies {　　
-    compile fileTree(include: ['*.jar'], dir: 'libs')
-    testCompile 'junit:junit:4.10'
-    compile 'com.android.support:appcompat-v7:23.4.0'
-    compile 'com.android.support.test:testing-support-lib:0.1'
+    compile fileTree(include: ['*.jar'], dir: 'libs')　　
+    testCompile 'junit:junit:4.10'　　
+    compile 'com.android.support:appcompat-v7:23.4.0'　　
+    compile 'com.android.support.test:testing-support-lib:0.1'　　
 
-    androidTestCompile 'com.android.support.test.uiautomator:uiautomator-v18:2.1.0'
-}
+    androidTestCompile 'com.android.support.test.uiautomator:uiautomator-v18:2.1.0'　　
+}　　
 
 ![](https://cloud.githubusercontent.com/assets/11782999/19374359/81a8dc86-91fd-11e6-80a8-dd1df1243790.png)
 
