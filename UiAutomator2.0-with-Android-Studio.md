@@ -41,8 +41,7 @@ android {
         }
     }
 }
-
-dependencies {
+dependencies {　　
     compile fileTree(include: ['*.jar'], dir: 'libs')
     testCompile 'junit:junit:4.10'
     compile 'com.android.support:appcompat-v7:23.4.0'
