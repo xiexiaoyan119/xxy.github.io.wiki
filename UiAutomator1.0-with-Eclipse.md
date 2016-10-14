@@ -11,6 +11,7 @@ android.jar：位于android-sdk-linux/platforms/android-23
 uiautomator.jar：位于android-sdk-linux/platforms/android-23  
 
 ##测试步骤##
+* 确保adb正常，且usb连接手机  
 * 确保待测应用在手机的home页面(即主页面)
 * 创建用例，用于与目标应用交互
 * 将用例build成jar包，并push至手机
