@@ -18,7 +18,89 @@ uiautomatorviewer：位于android-sdk-linux/tools
 
 *打开Android Studio,创建android项目　　
 
-*打开项目，
+*打开项目，配置app的build.gradle文件  
+apply plugin: 'com.android.application'
 
+android {
+    compileSdkVersion 23
+    buildToolsVersion "24.0.0"
+
+    defaultConfig {
+        applicationId "com.example.junittesting"
+        minSdkVersion 18
+        targetSdkVersion 23
+        versionCode 1
+        versionName "1.0"
+        testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+}
+
+dependencies {
+    compile fileTree(include: ['*.jar'], dir: 'libs')
+    testCompile 'junit:junit:4.10'
+    compile 'com.android.support:appcompat-v7:23.4.0'
+    compile 'com.android.support.test:testing-support-lib:0.1'
+
+    androidTestCompile 'com.android.support.test.uiautomator:uiautomator-v18:2.1.0'
+}
+
+![](https://cloud.githubusercontent.com/assets/11782999/19374359/81a8dc86-91fd-11e6-80a8-dd1df1243790.png)
+
+*编写测试用例脚本  
+package com.example.junittesting;
+import android.support.test.InstrumentationRegistry;
+import android.support.test.filters.SdkSuppress;
+import android.support.test.runner.AndroidJUnit4;
+import android.support.test.uiautomator.UiDevice;
+import android.support.test.uiautomator.UiObject;
+import android.support.test.uiautomator.UiObjectNotFoundException;
+import android.support.test.uiautomator.UiSelector;
+
+import org.junit.Before;
+import org.junit.Test;
+import org.junit.runner.RunWith;
+
+@RunWith(AndroidJUnit4.class)
+@SdkSuppress(minSdkVersion = 18)
+public class CalculatorInstrumentationTest {
+    private UiDevice device;
+
+    @Before
+    public void before() {
+        device = UiDevice.getInstance(InstrumentationRegistry.getInstrumentation());
+        device.pressHome();
+    }
+
+    @Test
+    public void demo() throws UiObjectNotFoundException {
+        UiObject Calculator = new UiObject(new UiSelector().description("计算器"));
+
+        Calculator.clickAndWaitForNewWindow();
+        //UiObject seven = new UiObject(new UiSelector().resourceId("com.miui.calculator:id/btn_7"));
+        UiObject seven = new UiObject(new UiSelector().resourceId("com.android.calculator2:id/digit7"));
+
+        seven.click();
+        //UiObject plus = new UiObject(new UiSelector().resourceId("com.miui.calculator:id/btn_plus"));
+        UiObject plus = new UiObject(new UiSelector().resourceId("com.android.calculator2:id/plus"));
+
+
+        plus.click();
+        //UiObject one = new UiObject(new UiSelector().resourceId("com.miui.calculator:id/btn_1"));
+        UiObject one = new UiObject(new UiSelector().resourceId("com.android.calculator2:id/digit1"));
+
+        one.click();
+        //UiObject result = new UiObject(new UiSelector().resourceId("com.miui.calculator:id/btn_plus"));
+        UiObject result = new UiObject(new UiSelector().resourceId("com.android.calculator2:id/plus"));
+        result.click();
+        device.pressBack();
+    }
+}
 
 adb shell am instrument -w -r -e debug false -e class com.example.junittesting.类名 com.example.junittesting.test/android.test.InstrumentationTestRunner
