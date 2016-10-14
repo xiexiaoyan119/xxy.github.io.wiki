@@ -110,4 +110,4 @@ public class CalculatorInstrumentationTest {
 ![](https://cloud.githubusercontent.com/assets/11782999/19377261/60feaf96-9217-11e6-8cdb-7d4c84815f0a.png)
 
 *命令行运行  
-adb shell am instrument -w -r -e debug false -e class com.example.junittesting.CalculatorInstrumentationTest com.example.junittesting.test/android.test.InstrumentationTestRunner
+adb shell am instrument -w -r -e debug false -e class com.example.junittesting.CalculatorInstrumentationTest  com.example.junittesting.test/android.support.test.runner.AndroidJUnitRunner
