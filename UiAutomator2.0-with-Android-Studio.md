@@ -7,6 +7,7 @@ uiautomatorviewer：位于android-sdk-linux/tools
 ![](https://cloud.githubusercontent.com/assets/11782999/19338868/6a4687ce-9152-11e6-9973-3b9113cd93d4.png)
 
 ##测试步骤##
+* 确保adb正常，且usb连接手机  
 * 确保待测应用在手机的home页面(即主页面)  
 * 创建用例，用于与目标应用交互  
 * 执行测试用例:两种方式，IDE右键运行或在pc命令行
@@ -102,4 +103,12 @@ public class CalculatorInstrumentationTest {
     }
 }
 
-adb shell am instrument -w -r -e debug false -e class com.example.junittesting.类名 com.example.junittesting.test/android.test.InstrumentationTestRunner
+*执行测试用例脚本  
+鼠标放在当前类页面的空白地方，右键－Run CalculatorInstrumentationTest即可
+
+
+*运行结果　　
+![](https://cloud.githubusercontent.com/assets/11782999/19377261/60feaf96-9217-11e6-8cdb-7d4c84815f0a.png)
+
+*命令行运行　　
+adb shell am instrument -w -r -e debug false -e class com.example.junittesting.CalculatorInstrumentationTest com.example.junittesting.test/android.test.InstrumentationTestRunner
