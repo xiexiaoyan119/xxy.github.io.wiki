@@ -1,7 +1,6 @@
-macbook
-Xcode
-Instruments->uiautomation
-iOS code
-
-KIF
-calabash
+macbook  
+Xcode  
+Instruments->uiautomation  
+iOS code  
+KIF  
+calabash  
