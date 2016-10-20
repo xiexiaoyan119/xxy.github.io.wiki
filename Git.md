@@ -12,4 +12,4 @@
 Host gerrit.com.cn(服务器地址)
    KexAlgorithms +diffie-hellman-group1-sha1
 * 再重新git clone....即成功clone
-* 参考www.openssh..com/legacy.html
+* 参考www.openssh.com/legacy.html
