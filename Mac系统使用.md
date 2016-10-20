@@ -10,7 +10,7 @@
 U盘启动安装
 
 ##常识##
-终端：launchpad-其他－终端，拖至快捷启动即可
+终端：launchpad-其他－终端，拖至快捷启动即可  
 u盘，只能读：u盘格式是ntfs格式， mac不识别，需要格式化为NFT32或安装Paragon NTFS for MAC OS X（需要正版）
 
 ##工具##
