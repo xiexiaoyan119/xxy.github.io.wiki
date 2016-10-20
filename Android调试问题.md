@@ -10,3 +10,6 @@ gradle clean和菜单build->Clean　Project一致，都是删除build文件夹
 ４、build.gradle下载类的编写规则？
 
 ５、如何删除冲突的类？
+
+６、避免每次启动都进行网络gradle
+File-Settings-Gradle->Offline work，选择本地目录
