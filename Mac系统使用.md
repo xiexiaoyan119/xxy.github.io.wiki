@@ -1,0 +1,17 @@
+##当前系统##
+启动时，Press option，查看默认启动的系统和其他系统的切换（Mac/Windows）
+
+##分区##
+启动时，Press Command+R，选择磁盘工具
+格式化，删除数据，分区
+
+##安装##
+在线安装：启动时，Press Command+R，选择在线安装
+U盘启动安装
+
+##常识##
+终端：launchpad-其他－终端，拖至快捷启动即可
+u盘，只能读：u盘格式是ntfs格式， mac不识别，需要格式化为NFT32或安装Paragon NTFS for MAC OS X（需要正版）
+
+##工具##
+IDE:xCode　双击安装
