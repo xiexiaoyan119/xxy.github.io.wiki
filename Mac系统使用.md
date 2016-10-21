@@ -26,6 +26,6 @@ Java
 brew：可能因为本机之前存在brew，又重新安装了brew导致，可卸载掉
 brew install wget：失败
 brew install pip:失败，　使用firfox下载get-pip.py解决，使用safari得到的文件，总是报语法错误
+https://bootstrap.pypa.io/get-pip.py  使用其他浏览器都会有类似语法错误信息
 
 pytest
-
