@@ -64,6 +64,7 @@ appstore{}
 生成自己的keystore：~/jdk1.8.0_65/bin/keytool -genkey -alias youapp.keystore -keyalg RSA  -validity 1000　 -keystore youapp.keystore  
 //输入第一个密码即可，最后一个密码回车即可，密码是一样的
 //在当前目录下产生youapp.keystore文件，若不加 -keystore，也会产生keystore信息，但看不到文件，通过keytool -list 可以查看；通过keytool -delete -alias youapp.keystore删除。
+keytool -list -v -keystore keystoreName -storepass keystorePassword //查看keystore文件的内容
 
 配置：默认使用~/.android/debug.keystore
 使用自定义的keystore:将生成的keystore文件mv至项目需要的位置
