@@ -21,3 +21,10 @@ Java安装后路径：
 ##工具##
 IDE:xCode　双击安装
 Git:开源提示安装
+Appium
+Java
+brew
+brew install wget
+brew install pip
+pytest
+
