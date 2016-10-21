@@ -23,8 +23,9 @@ IDE:xCode　双击安装
 Git:开源提示安装
 Appium
 Java
-brew
-brew install wget
-brew install pip
+brew：可能因为本机之前存在brew，又重新安装了brew导致，可卸载掉
+brew install wget：失败
+brew install pip:失败，　使用firfox下载get-pip.py解决，使用safari得到的文件，总是报语法错误
+
 pytest
 
