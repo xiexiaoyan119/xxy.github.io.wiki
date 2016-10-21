@@ -36,7 +36,7 @@ app:dexDebug
 //testCompile 'org.mockito:mockito-core:1.+'
 
 4、多渠道打包  
-buildTypes＋Product Flavo  
+buildTypes打包成几种类型，如debug, release
 单个打包命令：  
 ./gradlew assembleDebug  
 ./gradlew assemble**BuildTypes** 执行某个特定的任务  
@@ -45,6 +45,17 @@ buildTypes＋Product Flavo
 第一种方式：./gradlew assemble默认打包所有渠道的APK包  
 第二种方式：通过gradle文件配置(buildTypes+product flavo)  
 
-每新增一种渠道包，打开File->Project Struture->app->BuildTypes即可看各种渠道的配置信息
+每新增一种buildtypes，打开File->Project Struture->app->BuildTypes即可看各种types的配置信息
 
+ProductFlavors用于多种渠道包配置，且每种渠道包都会build出所有的buildTypes的包  
+如：
+buildTypes{
+debug{}
+release{}
+}
 
+productFlavors{
+mi{}
+appstore{}
+}  
+执行./gradlew assemble，将得到4个APK包，含midebug, mirelease, appstoredebug, appstorerelease.apk
