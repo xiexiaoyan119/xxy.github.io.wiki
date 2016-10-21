@@ -35,3 +35,16 @@ app:dexDebug
 
 //testCompile 'org.mockito:mockito-core:1.+'
 
+4、多渠道打包
+buildTypes＋Product Flavo
+单个打包命令：
+./gradlew assembleDebug
+./gradlew assemble**BuildTypes** 执行某个特定的任务
+
+全部打包命令：
+第一种方式：./gradlew assemble默认打包所有渠道的APK包
+第二种方式：通过gradle文件配置(buildTypes+product flavo)
+
+每新增一种渠道包，打开File->Project Struture->app->BuildTypes即可看各种渠道的配置信息
+
+
