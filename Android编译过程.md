@@ -83,8 +83,10 @@ signingConfigs {
 ./gradlew clean  
 ./gradlew assemble  
 结果successful即可，且~/项目/app/build/outputs/apk存在**app-Normal-release.apk**和app-Normal-release-unsigned.apk
+6、生成签名证书
+keytool -certreq -keyalg RSA -alias -file certreq.csr -keystore
 
-6、debug的默认配置？
+7、debug的默认配置？
 即使不配置任何信息，debug也会存在两种类型的文件，签名和未签名的  
 app-productflavor-debug.apk app-productflavorl-Debug-unsigned.apk
 
