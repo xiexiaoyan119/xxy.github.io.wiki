@@ -16,7 +16,16 @@ u盘，只能读：u盘格式是ntfs格式， mac不识别，需要格式化为N
 Java安装后路径：
 启动目录：/Library/Java/JavaVirtualMachines/jdk1.8.0_111.jdk/Contents/Home/bin
 /System/Library/Java
+Mac系统配置.bash_profile
+xiedeMacBook-Pro:sdk xiexie$ vi ~/.bash_profile 
 
+export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_111.jdk/Contents/Home
+export PATH=$JAVA_HOME/bin:$PATH
+export APPIUM_HOME=/Applications/Appium.app/Contents/Resources/node_modules/appium/bin
+export PATH=$APPIUM_HOME:$PATH
+export ANDROID_HOME=/Users/xiexie/Resource/sdk
+export PATH=$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools:$PATH
+                                                              
 
 ##工具##
 IDE:xCode　双击安装
