@@ -32,12 +32,16 @@ IDE:xCode　双击安装
 Appium：双击安装
 Java:双击安装
 配置环境变量至.bash_profile中
-brew：可能因为本机之前存在brew，又重新安装了brew导致，可卸载掉
-brew install wget：失败
-brew install pip:失败，　使用firfox下载get-pip.py解决，使用safari得到的文件，总是报语法错误
-https://bootstrap.pypa.io/get-pip.py  使用其他浏览器都会有类似语法错误信息
-执行pip文件：python get-pip.py
-安装pytest：sudo pip install pytest
+//brew：可能因为本机之前存在brew，又重新安装了brew导致，可卸载掉
+//brew install wget：失败
+//brew install pip:失败，　使用firfox下载get-pip.py解决，使用safari得到的文件，总是报语法错误
+//https://bootstrap.pypa.io/get-pip.py  使用其他浏览器都会有类似语法错误信息
+//执行pip文件：python get-pip.py
+//安装pytest：sudo pip install pytest
+
+弃pip用easy_install：pip下载太慢，而mac自带easy_install，执行命令：
+sudo easy_install pytest
+
 安装pyh：从浏览器下载，进入文件夹，执行安装命令 sudo python setup.py install
 
 
