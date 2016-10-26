@@ -43,6 +43,7 @@ Java:双击安装
 sudo easy_install pytest
 
 安装pyh：从浏览器下载，进入文件夹，执行安装命令 sudo python setup.py install
+安装requests：sudo easy_install requests
 
 
 pytest
