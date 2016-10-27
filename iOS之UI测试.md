@@ -11,4 +11,7 @@ calabash
 mac中如何查看ios的唯一标识，uuid通过itunes或xcode->window->devices
 Could not determine iOS SDK version
 
+###WebDriverAgent###
+fackbook提供，也是服务端和客户端的概念
+
 通过appstore注册appid，　有什么用处？
