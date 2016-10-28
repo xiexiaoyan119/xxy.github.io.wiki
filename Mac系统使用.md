@@ -47,3 +47,7 @@ sudo easy_install pytest
 
 
 pytest
+
+Mac命令行编辑：
+ctr+a跳到行首
+ctr+e跳到行尾
