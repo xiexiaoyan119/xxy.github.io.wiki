@@ -17,5 +17,16 @@ Could not determine iOS SDK version
 
 ###WebDriverAgent###
 fackbook提供，也是服务端和客户端的概念
+1. git clone https://github.com/facebook/WebDriverAgent
+执行脚本:
+cd WebDriverAgent
+./Scripts/bootstrap.sh
+
+2. Xcode打开WebDriverAgent项目，选择真机，build和test
+验证：http://localhost:5000/inspector
+
+3. 执行命令：
+cd /Users/xx/Documents/libusbmuxd
+iproxy 5000 8100 5e696e7d8f5620af0accc5d0b49776af354c88ac
 
 通过appstore注册appid，　有什么用处？
