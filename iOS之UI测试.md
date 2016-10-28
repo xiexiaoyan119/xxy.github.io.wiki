@@ -1,4 +1,8 @@
 ##macbook##
+##环境##
+安装brew
+通过brew安装其他工具:numpy, Carthage
+
 ##Xcode##
 ###基本设置###
 ##内部##
