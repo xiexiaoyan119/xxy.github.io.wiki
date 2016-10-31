@@ -48,6 +48,7 @@ sudo easy_install pytest
 
 pytest
 
-Mac命令行编辑：
-ctr+a跳到行首
-ctr+e跳到行尾
+##基本操作##
+命令行：ctr+a跳到行首，ctr+e跳到行尾
+左键：普通按键
+右键：ctr+按键
