@@ -29,4 +29,9 @@ cd WebDriverAgent
 cd /Users/xx/Documents/libusbmuxd
 iproxy 5000 8100 5e696e7d8f5620af0accc5d0b49776af354c88ac
 
+4. 已实现功能
+5. 未实现功能
+控制按钮双击，查看最近使用app
+发送控制命令，或在手机内部执行命令，如应用名://
+
 通过appstore注册appid，　有什么用处？
