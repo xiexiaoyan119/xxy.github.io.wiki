@@ -6,7 +6,8 @@
 ##Xcode##
 ###基本设置###
 ##内部##
-Instruments->uiautomation  
+instruments：内存泄漏, timeprofile, leaks, Allocations
+Instruments->uiautomation 
 iOS code  
 ##三方##
 KIF  
@@ -34,5 +35,6 @@ iproxy 5000 8100 5e696e7d8f5620af0accc5d0b49776af354c88ac
 控制按钮双击，查看最近使用app
 发送控制命令，或在手机内部执行命令，如应用名://
 跨应用
+微博的弹出框，取消的时候，检测不到（保存草稿，不保存，取消）
 
 通过appstore注册appid，　有什么用处？
