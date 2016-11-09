@@ -53,7 +53,7 @@ $ python
 ###Appium使用###  
 启动服务端：appium --log-timestamp 启动并有日期时间信息  
 使用客户端：test.py内容如下，执行python test.py即可  
-#coding:utf-8  
+coding:utf-8  
 from time import sleep  
 import sys
 from appium import webdriver
