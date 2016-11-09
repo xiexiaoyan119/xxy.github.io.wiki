@@ -95,7 +95,7 @@ if __name__ == '__main__':
         print "execute with error"
     finally:
         destory_driver()  
-服务端控制台：接收到客户端的请求，会准备push　jar包、apk等信息，进入设备，并执行用例  
+服务端控制台：接收到客户端的请求，进行adb检测、push　jar包、安装apk等信息，进入设备，并执行用例  
 
 ###Appium目录###  
 确认node的目录：$which node  
